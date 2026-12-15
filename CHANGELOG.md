@@ -45,6 +45,7 @@ L'historique git reste la source de vérité pour ce qui précède.
 
 
 ### Ajouté
+- **Analyse de securite** (`.github/workflows/securite.yml`, workflow partage `security-scan.yml`) : failles connues des dependances et des images, deux fois par semaine et a chaque push ; une faille nouvelle ou une panne part en notification ntfy.
 
 - **Licence BZ-1.1 sur le `Dockerfile` et la configuration**, avec une portée écrite en
   tête du fichier. Ce dépôt était public sans aucune licence, ce que la convention du
